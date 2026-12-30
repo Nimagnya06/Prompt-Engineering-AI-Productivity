@@ -1,0 +1,14 @@
+# Module 02 - Role-Based Prompting
+
+print("ROLE-BASED PROMPTING EXAMPLE")
+print("----------------------------")
+
+roles = [
+    "Act as a teacher and explain Artificial Intelligence.",
+    "Act as a career coach and give resume improvement tips.",
+    "Act as a travel planner and suggest a 3-day trip."
+]
+
+for number, prompt in enumerate(roles, start=1):
+    print(f"\nExample {number}:")
+    print(prompt)
